@@ -15,5 +15,5 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/darian-irvani"><img src="assets/btn-linkedin.svg" width="320" alt="Connect on LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/darian-irvani"><img src="assets/btn-linkedin.svg" width="400" alt="Connect on LinkedIn" /></a>
 </p>
